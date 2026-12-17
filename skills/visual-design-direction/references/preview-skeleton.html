@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!-- PAGE NAME --></title>
+<style>
+  :root {
+    /* Copy every value from design-tokens.md — do not invent new ones here */
+    --color-primary: #000000;
+    --color-secondary: #000000;
+    --color-accent: #000000;
+    --color-background: #ffffff;
+    --color-surface: #ffffff;
+    --color-text-primary: #000000;
+    --color-text-secondary: #555555;
+    --color-border: #e0e0e0;
+
+    --font-display: sans-serif;
+    --font-body: sans-serif;
+
+    --space-unit: 8px;
+    --container-max-width: 1200px;
+
+    --radius: 0px;
+    --shadow: none;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+  }
+  .container { max-width: var(--container-max-width); margin-inline: auto; padding-inline: calc(var(--space-unit) * 3); }
+  section { padding-block: calc(var(--space-unit) * 10); }
+
+  /* PAGE-SPECIFIC STYLES BELOW — implement the real section sequence from page-design-specifications.md */
+</style>
+</head>
+<body>
+
+<header class="container">
+  <!-- Real header per component-design-system.md -->
+</header>
+
+<main>
+  <section class="hero container">
+    <!-- Real hero per this page's hero sub-spec — real headline copy, not lorem ipsum -->
+  </section>
+
+  <!-- One <section> per row in this page's Section 4 table in page-design-specifications.md -->
+</main>
+
+<footer class="container">
+  <!-- Real footer per component-design-system.md -->
+</footer>
+
+</body>
+</html>
